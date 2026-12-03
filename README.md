@@ -14,6 +14,11 @@
 </ul>
 <p><h4>WebAI is an ongoing experiment, and its capabilities will expand as development continues.</h4></p>
 <h1>Screenshots</h1>
+<img width="1915" height="862" alt="image" src="https://github.com/user-attachments/assets/5c42f634-2950-4854-a647-86bd461293f3" />
+<hr>
+<img width="1872" height="850" alt="image" src="https://github.com/user-attachments/assets/49074358-5ca0-4b73-844b-e3ac352aa1a4" />
+<hr>
+<img width="1863" height="766" alt="image" src="https://github.com/user-attachments/assets/b03f4acc-a1c5-4202-b699-3be9ee59df8b" />
 <hr>
 <h1>Current Prototype</h1>
 <ul>
