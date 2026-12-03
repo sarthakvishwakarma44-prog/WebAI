@@ -1,0 +1,32 @@
+h1 {
+    text-align: center;
+}
+a {
+    text-decoration: none;
+}
+button {
+    background-color: #af0bb2;
+    color: white;
+    border: none;
+    padding: 0px 30px;
+    cursor: pointer;
+}
+.startbutton{
+    text-align: center;
+}
+body {
+    background-image: url("https://fastly.picsum.photos/id/11/2500/1667.jpg?hmac=xxjFJtAPgshYkysU_aqx2sZir-kIOjNR9vx0te7GycQ");
+    background-position: center;
+}
+h4 {
+    color: #07dd7d;
+}
+h1 {
+    color: #075ddd;
+}
+ul {
+    color: #40200b;
+}
+h3 {
+    color: #603a1e;
+}
